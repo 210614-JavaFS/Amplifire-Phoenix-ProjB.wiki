@@ -2,7 +2,7 @@ Welcome to the Amplifire-Phoenix-ProjB wiki!
 
 Sprint Planning
 
-
+------------------------------------------------------------
 
 Week Plans:
 
@@ -16,7 +16,7 @@ Thursday: Make presentation slides and practice
 
 Friday Presentation day
 
-
+----------------------------------------------------------
 
 Starting Point of Game: Somewhere in the basement
 
