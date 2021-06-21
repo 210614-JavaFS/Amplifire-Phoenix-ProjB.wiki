@@ -21,12 +21,20 @@ Goal of game: Escape the house
 
 
 Initial Rooms:
+
 Basement - Ground Floor - Dylan
+
 Living Room - 1st Floor - June
+
 Kitchen - 1st Floor - Jose Alfaro
+
 Bathroom - 1st Floor - June
+
 Master Beedroom - 2nd Floor - Javier 
+
 bedroom - 2nd Floor - Michael
+
 Dinning Room - 1st Floor - Matt
+
 Bathroom - 2ndFloor - Rose
 
