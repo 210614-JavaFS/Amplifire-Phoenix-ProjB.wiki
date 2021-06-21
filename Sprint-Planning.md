@@ -21,7 +21,7 @@ Friday Presentation day
 Starting Point of Game: Somewhere in the basement
 
 Goal of game: Escape the house
-
+---------------------------------------------------------
 
 Initial Rooms:
 
