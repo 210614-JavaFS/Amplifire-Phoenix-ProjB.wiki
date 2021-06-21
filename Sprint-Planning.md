@@ -2,6 +2,8 @@ Welcome to the Amplifire-Phoenix-ProjB wiki!
 
 Sprint Planning
 
+
+
 Week Plans:
 
 Monday: We will make the initial framework of the program
@@ -13,6 +15,7 @@ Wednesday: Merge all the rooms and test the game
 Thursday: Make presentation slides and practice
 
 Friday Presentation day
+
 
 
 Starting Point of Game: Somewhere in the basement
