@@ -56,3 +56,13 @@ We discussed the file structure of the project and our approach to it.
 
 
 ----------------------------------------------------------
+
+Thursday Standup:
+
+Discussed the work done the previous day. Everybody seems to be finished with their rooms. 
+
+Talked about the implementation of the key needed to escape will be done and how it would be done.
+
+We will start working on the presentation slides and discussing current bugs and fixing them today.
+
+
