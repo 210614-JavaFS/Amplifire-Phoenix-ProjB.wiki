@@ -31,6 +31,8 @@ Worked on Project B
 
 Did the practice HackerRank
 
+Today, we will work on finishing our rooms and adding in the extra features
+
 ----------------------------------------------------------
 
 Thursday Standup:
