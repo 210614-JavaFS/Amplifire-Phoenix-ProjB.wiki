@@ -57,6 +57,26 @@ We discussed the file structure of the project and our approach to it.
 
 ***
 
+Tuesday Standup:
+
+We went over exceptions and Errors
+
+Everyone implemented their own framework
+
+Today we will choose one and continue with that as our base
+
+***
+
+Wednesday Standup:
+
+Went over Exceptions yesterday
+
+We learned more about staging
+
+Worked on Project B
+
+Did the practice HackerRank
+
 ----------------------------------------------------------
 
 Thursday Standup:
