@@ -55,6 +55,8 @@ We will start doing the rooms tonight after training.
 We discussed the file structure of the project and our approach to it.
 
 
+***
+
 ----------------------------------------------------------
 
 Thursday Standup:
