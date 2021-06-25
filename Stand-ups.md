@@ -42,3 +42,12 @@ Discussed the work done the previous day. Everybody seems to be finished with th
 Talked about the implementation of the key needed to escape will be done and how it would be done.
 
 We will start working on the presentation slides and discussing current bugs and fixing them today.
+
+-----------------------------------------------------------
+Friday Standup:
+
+Discussed previous day training material(Comparable, Comparator, Maps and Lambda functions)
+
+Went over the slides for today's presentations.
+
+Went over the blockers for today for which it was that some members where nervous but more practice helped easing those nerves. 
